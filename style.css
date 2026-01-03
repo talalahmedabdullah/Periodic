@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+}
+
+h1 {
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+
+/* Table styling */
+#periodic {
+    border-collapse: collapse;
+    margin: auto;
+}
+
+/* All cells */
+#periodic td {
+    width: 55px;
+    height: 55px;
+    border: 1px solid #555;
+    text-align: center;
+    vertical-align: middle;
+    font-weight: bold;
+    cursor: pointer;
+    /* background: #ffffff; */
+    transition: 0.02s;
+}
+
+/* Atomic number */
+#periodic sup {
+    font-size: 10px;
+    display: block;
+    text-align: left;
+    margin-left: 3px;
+}
+
+/* Hover effect */
+#periodic td:hover {
+    background: #00b3ff;
+    transform: scale(1.05);
+}
+
+/* Empty cells */
+.empty {
+    border: none !important;
+    background: transparent !important;
+    cursor: default;
+}
+
+/* Spacer row */
+.spacer td {
+    height: 20px;
+}
+Color groups (basic)
+#H, #Li, #Na, #K, #Rb, #Cs, #Fr {
+    background-color: #ffc400;
+    color: #b9910e;
+}
+
+#H {
+    background-color: #00ee00;
+    color: #064e06;
+    
+}
+
+
+#Na, #K, #Rb, #Cs, #Fr {
+    background-color: #ff8433;
+    color: #8c532d;
+
+}
+#Be, #Mg, #Ca, #Sr, #Ba, #Ra {
+    background-color: #ff2f00;
+    color: #531204;
+}
+
+#He, #Ne, #Ar, #Kr, #Xe, #Rn, #Og {
+    background-color: #81ecec;
+    color: #186c6c;
+}
+
+#Sc, #Ti, #V, #Cr, #Mn, #Fe, #Co, #Ni, #Cu, #Zn, #Y, #Zr, #Nb, #Mo, #Tc, #Ru, #Rh, #Pd, #Ag, #Cd, #Hf, #Ta, #W, #Re, #Os, #Ir, #Pt, #Au, #Hg, #Rf, #Db, #Sg, #Bh, #Hs, #Cn {
+    background-color: #e658f3;
+    color: #611468;
+}
+
+#Mt, #Ds, #Rg, #Nh, #Fl, #Mc, #Lv {
+    background-color: #b6d3ef;
+    color: #0b121a;
+}
+
+#Mt, #Ds, #Rg, #Nh, #Fl, #Mc, #Lv {
+    background-color: #b6d3ef;
+    color: #0b121a;
+}
+
+#Al, #Ga, #In, #Sn, #Tl, #Pb, #Bi {
+    background-color: #2b92fa;
+    color: #102234;
+}
+
+#N, #O, #F, #Cl, #Br, #I, #At, #Ts{
+    background-color: #aed71c;
+    color: #0d1f0e;
+}
+
+#C, #P, #S, #Se{
+    background-color: #55f665;
+    color: #157344;
+}
+
+#B, #Si, #Ge, #As, #Sb, #Te, #Te, #Po {
+    background-color: #f6d015;
+    color: #5e5422;
+}
+
+#La, #Ce, #Pr, #Nd, #Pm, #Sm, #Eu,
+#Gd, #Tb, #Dy, #Ho, #Er, #Tm, #Yb, #Lu {
+    background-color: #55efc4;
+    color: #125845;
+}
+
+#Ac, #Th, #Pa, #U, #Np, #Pu, #Am,
+#Cm, #Bk, #Cf, #Es, #Fm, #Md, #No, #Lr {
+    background-color: #a29bfe;
+    color: #241e6f;
+}
+
+#Li {
+    background-color: aqua;
+}
